@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Студія: додати роботу</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body class="studio">
+<header class="st-head"><h1>Студія</h1><p class="lead">Тут додаються нові роботи. Порядок у списку дорівнює порядку на сайті.</p></header>
+
+<main class="st-main">
+  <form id="form" class="st-form" novalidate>
+    <h2 id="form-title">Нова робота</h2>
+    <label class="drop" id="drop"><input type="file" id="files" accept="image/*" multiple><span class="drop-text"><b>Обрати картинки</b><span>або перетягнути сюди. JPG, PNG чи WebP, до 10 кадрів</span></span></label>
+    <ul id="previews" class="st-prev"></ul>
+    <p class="err" id="e-files" role="alert"></p>
+    <label class="f"><span>Назва</span><input id="title" type="text" maxlength="40" autocomplete="off" placeholder="Наприклад, Lumi Skin"></label>
+    <p class="err" id="e-title" role="alert"></p>
+    <label class="f"><span>Що це</span><input id="kind" type="text" maxlength="40" autocomplete="off" placeholder="Наприклад, Інфографіка товару"></label>
+    <label class="f"><span>Група в «Актуальному»</span><input id="group" type="text" maxlength="20" list="groups" autocomplete="off" placeholder="Оберіть зі списку або впишіть нову"><datalist id="groups"></datalist></label>
+    <label class="f"><span>Кілька слів про роботу</span><textarea id="text" rows="3" maxlength="320"></textarea></label>
+    <label class="f"><span>Посилання на Figma або Canva, якщо є</span><input id="link" type="url" autocomplete="off" placeholder="https://"></label>
+    <p class="err" id="e-link" role="alert"></p>
+    <p class="acts"><button class="btn go" type="submit" id="submit">Додати до списку</button><button class="textlink" type="button" id="cancel" hidden>Скасувати</button></p>
+  </form>
+
+  <section class="st-list" aria-labelledby="list-h">
+    <h2 id="list-h">Порядок на сайті</h2>
+    <ol id="list"></ol>
+  </section>
+</main>
+
+<footer class="st-save">
+  <p id="state" role="status">Змін поки немає.</p>
+  <p class="acts"><button class="btn go" type="button" id="save" disabled>Зберегти</button></p>
+</footer>
+<p id="toast" role="status"></p>
+<script src="js/works.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>

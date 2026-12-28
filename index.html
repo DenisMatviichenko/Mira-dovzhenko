@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mira Dovzhenko, дизайнер-маркетолог</title>
+<meta name="description" content="Мірослава Довженко, дизайнер-маркетолог. Інфографіка, сторіс, логотипи й мудборди. 13 робіт у портфоліо, 50 $ за одну роботу.">
+<meta name="theme-color" content="#facbde">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mira Dovzhenko, дизайнер-маркетолог">
+<meta property="og:description" content="Інфографіка, сторіс, логотипи й мудборди. 50 $ за одну роботу.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js'); document.fonts?.load('700 1em Fixel', 'Mi Мі')</script>
+</head>
+<body>
+<a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">До вмісту</a>
+
+<header class="bar">
+  <a class="me" href="#golovna" aria-label="На головну"><span class="ring"><img src="img/mira/avatar.webp" width="40" height="40" alt=""></span><b data-handle>Mira Dovzhenko</b></a>
+  <nav class="links" aria-label="Головне меню"><a href="#roboty" data-nav="works">Роботи</a><a href="#pro-mene" data-nav="about">Про мене</a><a href="#tsina" data-nav="price">Ціна</a></nav>
+  <div class="quick"><a class="round" href="#tsina" data-ico="heart" aria-label="Вподобані роботи"><span class="count" data-count></span></a><a class="round" data-tg data-ico="send" href="https://t.me/nonameSlavik" target="_blank" rel="noopener" aria-label="Написати в Telegram"></a></div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<nav class="tabs" aria-label="Швидке меню">
+  <a href="#golovna" data-nav="home" data-ico="home"><span>Головна</span></a>
+  <a href="#roboty" data-nav="works" data-ico="grid"><span>Роботи</span></a>
+  <a href="#tsina" data-nav="price" data-ico="cup"><span>Ціна</span></a>
+  <a href="#pro-mene" data-nav="about" data-ico="user"><span>Про мене</span></a>
+</nav>
+
+<svg id="pour" preserveAspectRatio="none" aria-hidden="true"><path class="p-matcha"/><path class="p-milk"/><path class="p-page"/></svg>
+
+<dialog id="viewer" aria-label="Перегляд роботи">
+  <div class="v-bars" aria-hidden="true"></div>
+  <div class="v-top"><p class="v-who who"></p><button class="round v-pause" type="button" data-act="v-pause" data-ico="pause" aria-label="Пауза"></button><button class="round" type="button" data-act="close" data-ico="x" aria-label="Закрити"></button></div>
+  <button class="round v-prev" type="button" data-act="v-prev" data-ico="left" aria-label="Назад"></button>
+  <div class="v-stage"></div>
+  <button class="round v-next" type="button" data-act="v-next" data-ico="right" aria-label="Далі"></button>
+  <div class="v-foot"></div>
+</dialog>
+
+<p id="toast" role="status"></p>
+<noscript><p style="padding:24px">Мірослава Довженко, дизайнер-маркетолог. 50 $ за одну роботу. Telegram: <a href="https://t.me/nonameSlavik">@nonameSlavik</a></p></noscript>
+<script src="js/works.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
