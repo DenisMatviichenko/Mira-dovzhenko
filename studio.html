@@ -12,6 +12,14 @@
 <body class="studio">
 <header class="st-head"><h1>Студія</h1><p class="lead">Тут додаються нові роботи. Порядок у списку дорівнює порядку на сайті.</p></header>
 
+<form id="gate" class="st-form st-gate" hidden>
+  <h2>Вхід</h2>
+  <input type="text" name="username" value="mira" autocomplete="username" hidden>
+  <label class="f"><span>Пароль</span><input id="pass" name="password" type="password" autocomplete="current-password"></label>
+  <p class="err" id="e-pass" role="alert"></p>
+  <p class="acts"><button class="btn go" type="submit" id="enter">Увійти</button></p>
+</form>
+
 <main class="st-main">
   <form id="form" class="st-form" novalidate>
     <h2 id="form-title">Нова робота</h2>

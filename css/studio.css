@@ -21,3 +21,4 @@
 @media (max-width:900px){.st-main{grid-template-columns:1fr} .studio{padding-bottom:120px}}
 @media (max-width:640px){.st-list li{flex-wrap:wrap;gap:8px 12px} .st-list p{flex:1 0 60%} .st-list .tools{margin-left:64px} #state{font-size:var(--small)}}
 .st-list .tools{display:flex;gap:6px}
+.st-gate{margin:0 var(--m) 40px;max-width:520px} .locked .st-main,.locked .st-save{display:none} .st-save a{color:inherit}

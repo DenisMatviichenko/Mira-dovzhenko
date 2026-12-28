@@ -1,7 +1,7 @@
 /* Студія. Працює в самому браузері: стискає картинки, оновлює список робіт і зберігає сайт. */
 (() => {
   'use strict';
-  const S = window.MIRA, $ = (s, r = document) => r.querySelector(s);
+  let S = window.MIRA; const $ = (s, r = document) => r.querySelector(s);
   let works = JSON.parse(JSON.stringify(S.works)), dirty = false, editing = null, shots = [];
   const files = new Map();                    // нові картинки: шлях -> Blob
   const url = new Map();                      // тимчасові адреси для прев'ю
@@ -20,7 +20,7 @@
   function draw() {
     $('#list').innerHTML = works.map((w, i) => { const o = w.images[w.cover | 0] || w.images[0]; return `<li draggable="true" data-i="${i}" style="${tone(i, works.length)}"><span class="pic"><img src="${esc(src(o.small || o.src))}" width="${o.w}" height="${o.h}" alt=""></span><p><b>${i + 1}. ${esc(w.title)}</b><span>${esc(w.kind || w.group)}</span></p><span class="tools"><button class="round" type="button" data-a="up" ${i ? '' : 'disabled'} aria-label="Вище: ${esc(w.title)}">${ico('up')}</button><button class="round" type="button" data-a="down" ${i < works.length - 1 ? '' : 'disabled'} aria-label="Нижче: ${esc(w.title)}">${ico('down')}</button><button class="round" type="button" data-a="edit" aria-label="Змінити: ${esc(w.title)}">${ico('edit')}</button><button class="round" type="button" data-a="del" aria-label="Прибрати: ${esc(w.title)}">${ico('del')}</button></span></li>`; }).join('');
     $('#groups').innerHTML = [...new Set(works.map((w) => w.group))].map((g) => `<option value="${esc(g)}">`).join('');
-    $('#save').disabled = !dirty; if (dirty) $('#state').textContent = 'Є зміни. Натисніть «Зберегти», щоб вони потрапили на сайт.';
+    $('#save').disabled = !dirty; if (dirty) $('#state').textContent = 'Є зміни. Натисніть «' + $('#save').textContent + '», щоб вони потрапили на сайт.';
   }
   const shift = (a, b) => { if (b < 0 || b >= works.length || a === b) return; works.splice(b, 0, works.splice(a, 1)[0]); dirty = true; draw(); };
   $('#list').addEventListener('click', (e) => {
@@ -36,7 +36,9 @@
   L.addEventListener('dragend', () => { from = null; [...L.children].forEach((x) => x.classList.remove('drag', 'over')); });
 
   /* ---------- картинки ---------- */
-  const toBlob = (c, q) => new Promise((ok) => c.toBlob((b) => (b && b.type === 'image/webp' ? ok(b) : c.toBlob(ok, 'image/png')), 'image/webp', q));
+  const clear = (c) => { const t = document.createElement('canvas'); t.width = t.height = 64; const x = t.getContext('2d'); x.drawImage(c, 0, 0, 64, 64); return x.getImageData(0, 0, 64, 64).data.some((v, i) => i % 4 === 3 && v < 250); };
+  /* Safari не вміє робити WebP: тоді JPG, а для прозорих картинок PNG */
+  const toBlob = (c, q) => new Promise((ok) => c.toBlob((b) => (b && b.type === 'image/webp' ? ok(b) : clear(c) ? c.toBlob(ok, 'image/png') : c.toBlob(ok, 'image/jpeg', q)), 'image/webp', q));
   async function shrink(bmp, max, q) { const w = Math.min(max, bmp.width), h = Math.round((bmp.height * w) / bmp.width), c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(bmp, 0, 0, w, h); return { blob: await toBlob(c, q), w, h }; }
   async function take(list) {
     $('#e-files').textContent = '';
@@ -61,7 +63,7 @@
     $('#e-files').textContent = shots.length ? '' : 'Додайте хоча б одну картинку.'; $('#e-title').textContent = title ? '' : 'Впишіть назву роботи.'; $('#e-link').textContent = !link || /^https?:\/\/\S+\.\S+/.test(link) ? '' : 'Посилання має починатися з https://';
     const bad = !shots.length ? '#files' : !title ? '#title' : $('#e-link').textContent ? '#link' : ''; if (bad) { $(bad).focus(); return; }
     const id = editing ? editing.id : slug(title), stamp = Date.now().toString(36);
-    const images = shots.map((s, k) => { if (!s.full) return { ...s }; const ext = s.full.blob.type === 'image/webp' ? 'webp' : 'png', p = `img/works/${id}-${stamp}-${k + 1}`; files.set(`${p}.${ext}`, s.full.blob); files.set(`${p}-s.${ext}`, s.thumb.blob); return { src: `${p}.${ext}`, small: `${p}-s.${ext}`, w: s.full.w, h: s.full.h, alt: shots.length > 1 ? `${title}, кадр ${k + 1}` : title }; });
+    const images = shots.map((s, k) => { if (!s.full) return { ...s }; const e = (b) => ({ 'image/webp': 'webp', 'image/jpeg': 'jpg' }[b.type] || 'png'), ext = e(s.full.blob), xs = e(s.thumb.blob), p = `img/works/${id}-${stamp}-${k + 1}`; files.set(`${p}.${ext}`, s.full.blob); files.set(`${p}-s.${xs}`, s.thumb.blob); return { src: `${p}.${ext}`, small: `${p}-s.${xs}`, w: s.full.w, h: s.full.h, alt: shots.length > 1 ? `${title}, кадр ${k + 1}` : title }; });
     const w = { ...(editing || {}), id, title, kind: v('kind') || 'Робота', group: v('group') || 'Роботи', text: v('text'), link, images }; if ((w.cover | 0) >= images.length) delete w.cover;
     if (editing) works[works.indexOf(editing)] = w; else works.push(w);
     dirty = true; toast(editing ? 'Оновлено. Не забудьте зберегти' : 'Додано в кінець списку. Не забудьте зберегти'); reset(); draw();
@@ -99,10 +101,50 @@
     all.set('js/works.js', new TextEncoder().encode(worksFile()));
     const a = document.createElement('a'); a.href = URL.createObjectURL(zip([...all])); a.download = whole ? 'mira-site.zip' : 'mira-onovlennya.zip'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); return whole;
   }
+
+  /* ---------- публікація через /api/studio ---------- */
+  let pass = '', base = '', online = false, sent = new Map(), watch = 0;
+  const SAY = { password: 'Пароль не підійшов.', changed: 'Сайт тим часом змінили в іншому місці. Оновіть сторінку студії й додайте роботу ще раз.', big: 'Одна з картинок завелика. Збережіть її як JPG і додайте знову.', 'github-access': 'Немає доступу до GitHub: імовірно, закінчився токен. Напишіть розробнику.', setup: 'Публікацію ще не налаштовано. Напишіть розробнику.', busy: 'Забагато спроб. Зачекайте хвилину й повторіть.' };
+  async function api(body) {
+    for (let n = 0; ; n++) {
+      const r = await fetch('/api/studio', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ password: pass, ...body }) });
+      if (r.status === 429) { if (body.action === 'load' || n > 2) throw new Error('busy'); await new Promise((ok) => setTimeout(ok, 21000)); continue; }
+      const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || 'server'); return d;
+    }
+  }
+  const b64 = (blob) => new Promise((ok, no) => { const f = new FileReader(); f.onload = () => ok(f.result.slice(f.result.indexOf(',') + 1)); f.onerror = no; f.readAsDataURL(blob); });
+  async function toSite(say) {
+    const used = [...new Set(works.flatMap((w) => w.images.flatMap((o) => [o.src, o.small])))].filter((p) => files.has(p)), todo = used.filter((p) => !sent.has(p)), packs = []; let size = Infinity;
+    for (const p of todo) { const n = files.get(p).size; if (size + n > 3e6 || packs.at(-1).length === 10) { packs.push([]); size = 0; } packs.at(-1).push(p); size += n; }
+    for (const [k, pack] of packs.entries()) { say(`Завантажую картинки: ${k + 1} з ${packs.length}…`); const d = await api({ action: 'upload', files: await Promise.all(pack.map(async (p) => ({ path: p, data: await b64(files.get(p)) }))) }); d.files.forEach((f) => sent.set(f.path, f.sha)); }
+    say('Публікую…'); const d = await api({ action: 'publish', base, works, files: used.map((p) => ({ path: p, sha: sent.get(p) })) }); base = d.sha; return d.text;
+  }
+  async function wait(text, me) {
+    for (let k = 0; k < 60; k++) { await new Promise((ok) => setTimeout(ok, 5000)); if (me !== watch || dirty) return; try { if (await (await fetch('js/works.js', { cache: 'no-store' })).text() === text) { $('#state').innerHTML = 'Готово, сайт оновлено. <a href="./#roboty" target="_blank">Подивитися</a>'; return; } } catch { /* спробуємо ще */ } }
+    if (me === watch && !dirty) $('#state').textContent = 'Зміни збережено, але сайт оновлюється довше, ніж зазвичай. Перевірте його за кілька хвилин.';
+  }
+  const lock = (on) => document.body.classList.toggle('locked', on);
+  $('#gate').addEventListener('submit', async (e) => {
+    e.preventDefault(); const er = $('#e-pass'), b = $('#enter'); pass = $('#pass').value; er.textContent = ''; if (!pass) { er.textContent = 'Впишіть пароль.'; return; } b.disabled = true;
+    try { const d = await api({ action: 'load' }), w = {}; new Function('window', d.text)(w); S = w.MIRA; works = JSON.parse(JSON.stringify(S.works)); base = d.sha; $('#pass').value = ''; $('#gate').hidden = true; lock(false); draw(); $('#form-title').scrollIntoView({ block: 'center' }); }
+    catch (x) { er.textContent = SAY[x.message] || 'Не вдалося увійти. Перевірте інтернет і спробуйте ще раз.'; $('#pass').focus(); } finally { b.disabled = false; }
+  });
+  (async () => {
+    if (!location.protocol.startsWith('http')) return; lock(true);
+    try { const r = await fetch('/api/studio', { cache: 'no-store' }); online = r.ok && (await r.json()).ready === true; } catch { online = false; }
+    if (online) { $('#save').textContent = 'Опублікувати'; $('#gate').hidden = false; $('#pass').focus(); } else lock(false);
+  })();
+
   $('#save').addEventListener('click', async () => {
-    const b = $('#save'), st = $('#state'); b.disabled = true; st.textContent = 'Зберігаю…';
+    const b = $('#save'), st = $('#state'), was = document.querySelector('main'); b.disabled = true; st.textContent = 'Зберігаю…'; watch++;
+    if (online) {
+      was.inert = true;
+      try { const text = await toSite((m) => { st.textContent = m; }); dirty = false; toast('Опубліковано'); st.textContent = 'Опубліковано. Чекаю, поки оновиться сайт…'; wait(text, watch); }
+      catch (e) { b.disabled = false; st.textContent = SAY[e.message] || 'Не вдалося опублікувати. Зміни ще тут, спробуйте ще раз.'; }
+      was.inert = false; return;
+    }
     try {
-      if (location.protocol === 'file:' && window.showDirectoryPicker) { await toFolder(); st.textContent = 'Збережено в папку сайту. Тепер перетягніть цю папку в Netlify, на сторінку Deploys.'; }
+      if (location.protocol === 'file:' && window.showDirectoryPicker) { await toFolder(); st.textContent = 'Збережено в папку сайту. Щоб зміни побачили всі, запуште папку на GitHub.'; }
       else { const whole = await toZip(); st.textContent = whole ? 'Готово: у файлі mira-site.zip весь сайт з новими роботами. Перетягніть цей файл у Netlify, на сторінку Deploys.' : 'Готово: розпакуйте mira-onovlennya.zip поверх папки сайту.'; }
       dirty = false; toast('Збережено');
     } catch (e) { b.disabled = false; st.textContent = e.name === 'AbortError' ? 'Збереження скасовано. Зміни ще тут.' : e.message === 'not-site' ? 'Це не папка сайту. Оберіть ту, де лежить index.html.' : 'Не вдалося зберегти. Перевірте інтернет і спробуйте ще раз.'; }
