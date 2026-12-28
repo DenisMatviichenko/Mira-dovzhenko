@@ -95,8 +95,8 @@ mark{background:var(--matcha);color:var(--choco);padding:0 .16em .04em;border-ra
 .circles::-webkit-scrollbar{display:none}
 .circles li{flex:1 0 auto;width:clamp(86px,10.4vw,164px);transition-delay:calc(var(--n)*55ms)}
 .circles button{display:block;width:100%;text-align:center;font-weight:600;font-size:var(--small)}
-.circles .ring{aspect-ratio:1;overflow:hidden;padding:5px;margin-bottom:10px}
-.circles .ring img{height:100%;object-fit:cover;background:var(--c)}
+.circles .ring{position:relative;aspect-ratio:1;overflow:hidden;padding:0;margin-bottom:10px}
+.circles .ring img{position:absolute;left:5px;top:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:cover;background:var(--c)}
 .circles .seen .ring{border-color:color-mix(in srgb,var(--straw) 26%,transparent)}
 
 /* ---------- роботи: сітка ---------- */
