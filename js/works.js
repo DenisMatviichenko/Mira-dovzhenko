@@ -15,12 +15,12 @@ window.MIRA = {
       group: "Застосунки",
       text: "Мобільний застосунок з AI-помічником. Чотири екрани: список чатів, новий чат, діалог і голосовий режим. Пастельні картки на старті підказують, про що можна попросити.",
       link: "https://www.figma.com/design/8tpyZncwLGNPSbH1OBqOdu/Untitled?node-id=0-1",
-      cover: 1,         // з якого кадру починати обкладинку (0 = перший)
+      cover: 1,
       images: [
-        { src: 'img/works/01-ai-chat-1.webp', small: 'img/works/01-ai-chat-1-s.webp', w: 900, h: 1890, alt: "Список чатів" },
-        { src: 'img/works/01-ai-chat-2.webp', small: 'img/works/01-ai-chat-2-s.webp', w: 900, h: 1886, alt: "Новий чат із вітанням «Hi Mira!» і чотирма пастельними картками" },
-        { src: 'img/works/01-ai-chat-3.webp', small: 'img/works/01-ai-chat-3-s.webp', w: 900, h: 1886, alt: "Діалог з помічником" },
-        { src: 'img/works/01-ai-chat-4.webp', small: 'img/works/01-ai-chat-4-s.webp', w: 900, h: 1890, alt: "Голосовий режим на темному тлі" },
+        { src: "img/works/01-ai-chat-1.webp", small: "img/works/01-ai-chat-1-s.webp", w: 900, h: 1890, alt: "Список чатів" },
+        { src: "img/works/01-ai-chat-2.webp", small: "img/works/01-ai-chat-2-s.webp", w: 900, h: 1886, alt: "Новий чат із вітанням «Hi Mira!» і чотирма пастельними картками" },
+        { src: "img/works/01-ai-chat-3.webp", small: "img/works/01-ai-chat-3-s.webp", w: 900, h: 1886, alt: "Діалог з помічником" },
+        { src: "img/works/01-ai-chat-4.webp", small: "img/works/01-ai-chat-4-s.webp", w: 900, h: 1890, alt: "Голосовий режим на темному тлі" },
       ],
     },
     {
@@ -31,11 +31,11 @@ window.MIRA = {
       text: "П’ять слайдів для рідкого колагену. Кожен відповідає на одне питання покупця: що це, що всередині, кому потрібно, як пити й скільки коштує.",
       link: "https://www.figma.com/design/fuwpfL9mdpZ87Fht4PnE2H/Untitled",
       images: [
-        { src: 'img/works/02-elixir-beauty-1.webp', small: 'img/works/02-elixir-beauty-1-s.webp', w: 1080, h: 1441, alt: "Головний слайд: пляшка колагену серед манго" },
-        { src: 'img/works/02-elixir-beauty-2.webp', small: 'img/works/02-elixir-beauty-2-s.webp', w: 1080, h: 1441, alt: "Склад: колаген, вітамін C, біотин та екстракти" },
-        { src: 'img/works/02-elixir-beauty-3.webp', small: 'img/works/02-elixir-beauty-3-s.webp', w: 1080, h: 1439, alt: "Шість ознак, що колаген потрібен" },
-        { src: 'img/works/02-elixir-beauty-4.webp', small: 'img/works/02-elixir-beauty-4-s.webp', w: 1080, h: 1445, alt: "Як пити: одразу або з улюбленими напоями" },
-        { src: 'img/works/02-elixir-beauty-5.webp', small: 'img/works/02-elixir-beauty-5-s.webp', w: 1080, h: 1437, alt: "Два формати на вибір і ціна" },
+        { src: "img/works/02-elixir-beauty-1.webp", small: "img/works/02-elixir-beauty-1-s.webp", w: 1080, h: 1441, alt: "Головний слайд: пляшка колагену серед манго" },
+        { src: "img/works/02-elixir-beauty-2.webp", small: "img/works/02-elixir-beauty-2-s.webp", w: 1080, h: 1441, alt: "Склад: колаген, вітамін C, біотин та екстракти" },
+        { src: "img/works/02-elixir-beauty-3.webp", small: "img/works/02-elixir-beauty-3-s.webp", w: 1080, h: 1439, alt: "Шість ознак, що колаген потрібен" },
+        { src: "img/works/02-elixir-beauty-4.webp", small: "img/works/02-elixir-beauty-4-s.webp", w: 1080, h: 1445, alt: "Як пити: одразу або з улюбленими напоями" },
+        { src: "img/works/02-elixir-beauty-5.webp", small: "img/works/02-elixir-beauty-5-s.webp", w: 1080, h: 1437, alt: "Два формати на вибір і ціна" },
       ],
     },
     {
@@ -46,12 +46,12 @@ window.MIRA = {
       text: "Шість чорно-білих постів для блогу про власну справу. Портрет, деталі, цитата й місто чергуються, щоб профіль читався як одна історія.",
       link: "https://www.figma.com/design/CFsAgyOQr2G68QCVLpIrCX/Untitled",
       images: [
-        { src: 'img/works/03-strichka-1.webp', small: 'img/works/03-strichka-1-s.webp', w: 900, h: 900, alt: "Чорно-білий портрет" },
-        { src: 'img/works/03-strichka-2.webp', small: 'img/works/03-strichka-2-s.webp', w: 900, h: 900, alt: "Кава й записник на столі" },
-        { src: 'img/works/03-strichka-3.webp', small: 'img/works/03-strichka-3-s.webp', w: 900, h: 900, alt: "Робота за ноутбуком" },
-        { src: 'img/works/03-strichka-4.webp', small: 'img/works/03-strichka-4-s.webp', w: 900, h: 900, alt: "Цитата: якщо твій план не працює, змінюй план, але не ціль" },
-        { src: 'img/works/03-strichka-5.webp', small: 'img/works/03-strichka-5-s.webp', w: 900, h: 900, alt: "Робочий стіл біля вікна" },
-        { src: 'img/works/03-strichka-6.webp', small: 'img/works/03-strichka-6-s.webp', w: 900, h: 900, alt: "Жінка переходить вулицю" },
+        { src: "img/works/03-strichka-1.webp", small: "img/works/03-strichka-1-s.webp", w: 900, h: 900, alt: "Чорно-білий портрет" },
+        { src: "img/works/03-strichka-2.webp", small: "img/works/03-strichka-2-s.webp", w: 900, h: 900, alt: "Кава й записник на столі" },
+        { src: "img/works/03-strichka-3.webp", small: "img/works/03-strichka-3-s.webp", w: 900, h: 900, alt: "Робота за ноутбуком" },
+        { src: "img/works/03-strichka-4.webp", small: "img/works/03-strichka-4-s.webp", w: 900, h: 900, alt: "Цитата: якщо твій план не працює, змінюй план, але не ціль" },
+        { src: "img/works/03-strichka-5.webp", small: "img/works/03-strichka-5-s.webp", w: 900, h: 900, alt: "Робочий стіл біля вікна" },
+        { src: "img/works/03-strichka-6.webp", small: "img/works/03-strichka-6-s.webp", w: 900, h: 900, alt: "Жінка переходить вулицю" },
       ],
     },
     {
@@ -62,7 +62,7 @@ window.MIRA = {
       text: "Каліграфічний напис на акварельній плямі пудрово-рожевого кольору.",
       link: "https://www.figma.com/design/gtmRW1t1M9CTwN3LFZKs0u/Logo",
       images: [
-        { src: 'img/works/04-gigi-1.webp', small: 'img/works/04-gigi-1-s.webp', w: 1080, h: 1078, alt: "Логотип Gigi: біла каліграфія на рожевій акварелі" },
+        { src: "img/works/04-gigi-1.webp", small: "img/works/04-gigi-1-s.webp", w: 1080, h: 1078, alt: "Логотип Gigi: біла каліграфія на рожевій акварелі" },
       ],
     },
     {
@@ -73,7 +73,7 @@ window.MIRA = {
       text: "Вакансія в Гамбурзі, подана як кадр із казки про шоколад. Зарплату, місто й умови видно з першого погляду.",
       link: "https://www.figma.com/design/jSRIVm0eoK7IUztx5TzmMu/Untitled",
       images: [
-        { src: 'img/works/05-shokoladna-fabryka-1.webp', small: 'img/works/05-shokoladna-fabryka-1-s.webp', w: 1080, h: 1922, alt: "Креатив «Шоколадна фабрика»: робота в Німеччині, від 2500 євро на місяць" },
+        { src: "img/works/05-shokoladna-fabryka-1.webp", small: "img/works/05-shokoladna-fabryka-1-s.webp", w: 1080, h: 1922, alt: "Креатив «Шоколадна фабрика»: робота в Німеччині, від 2500 євро на місяць" },
       ],
     },
     {
@@ -84,8 +84,8 @@ window.MIRA = {
       text: "Дві картки для новорічного гнома: одна з перевагами, друга чиста, без зайвих слів. Сніг, гірлянди й дерево створюють настрій ще до тексту.",
       link: "https://www.figma.com/design/rKCn9WE1QP5JwjK9ItlBBi/Untitled",
       images: [
-        { src: 'img/works/06-christmas-gnome-1.webp', small: 'img/works/06-christmas-gnome-1-s.webp', w: 1080, h: 1543, alt: "Картка з трьома перевагами гнома" },
-        { src: 'img/works/06-christmas-gnome-2.webp', small: 'img/works/06-christmas-gnome-2-s.webp', w: 1080, h: 1543, alt: "Чиста картка з гномом на дерев’яній підставці" },
+        { src: "img/works/06-christmas-gnome-1.webp", small: "img/works/06-christmas-gnome-1-s.webp", w: 1080, h: 1543, alt: "Картка з трьома перевагами гнома" },
+        { src: "img/works/06-christmas-gnome-2.webp", small: "img/works/06-christmas-gnome-2-s.webp", w: 1080, h: 1543, alt: "Чиста картка з гномом на дерев’яній підставці" },
       ],
     },
     {
@@ -96,7 +96,7 @@ window.MIRA = {
       text: "Концепт обкладинки, де героїня номера я сама. Ліпнина, пудровий фон і заголовки кольору капучино.",
       link: "",
       images: [
-        { src: 'img/works/07-vogue-1.webp', small: 'img/works/07-vogue-1-s.webp', w: 1080, h: 1920, alt: "Концепт обкладинки Vogue з Мірославою Довженко в білому костюмі" },
+        { src: "img/works/07-vogue-1.webp", small: "img/works/07-vogue-1-s.webp", w: 1080, h: 1920, alt: "Концепт обкладинки Vogue з Мірославою Довженко в білому костюмі" },
       ],
     },
     {
@@ -107,7 +107,7 @@ window.MIRA = {
       text: "Колаж у настрої аніме «Nana»: темне мереживо, ланцюги, полуниця й кадри з моєї зйомки.",
       link: "",
       images: [
-        { src: 'img/works/08-nana-1.webp', small: 'img/works/08-nana-1-s.webp', w: 1080, h: 1718, alt: "Колаж із фотографій Міри та кадрів аніме «Nana»" },
+        { src: "img/works/08-nana-1.webp", small: "img/works/08-nana-1-s.webp", w: 1080, h: 1718, alt: "Колаж із фотографій Міри та кадрів аніме «Nana»" },
       ],
     },
     {
@@ -118,7 +118,7 @@ window.MIRA = {
       text: "Полиця ароматів на одному аркуші: Tom Ford, Victoria’s Secret, Miss Dior, Yves Saint Laurent та інші.",
       link: "",
       images: [
-        { src: 'img/works/09-perfumery-1.webp', small: 'img/works/09-perfumery-1-s.webp', w: 1080, h: 1350, alt: "Постер із добіркою парфумів на персиковому тлі" },
+        { src: "img/works/09-perfumery-1.webp", small: "img/works/09-perfumery-1-s.webp", w: 1080, h: 1350, alt: "Постер із добіркою парфумів на персиковому тлі" },
       ],
     },
     {
@@ -129,7 +129,7 @@ window.MIRA = {
       text: "Мереживо, макіяж, круасан з малиною і матча з полуницею. Звідси взято й кольори цього сайту: Pink Marshmallow та Chocolate Fondant з палітри Pantone.",
       link: "",
       images: [
-        { src: 'img/works/10-moodboard-1.webp', small: 'img/works/10-moodboard-1-s.webp', w: 2000, h: 1414, alt: "Мудборд Lifestyle: мереживо, косметика, матча та зразки Pantone" },
+        { src: "img/works/10-moodboard-1.webp", small: "img/works/10-moodboard-1-s.webp", w: 2000, h: 1414, alt: "Мудборд Lifestyle: мереживо, косметика, матча та зразки Pantone" },
       ],
     },
     {
@@ -140,9 +140,9 @@ window.MIRA = {
       text: "Три сторіс про рукавиці для магазину Abrams: копії проти оригіналу, промо й знайомий біль, коли екіпірування підводить.",
       link: "",
       images: [
-        { src: 'img/works/11-mechanix-1.webp', small: 'img/works/11-mechanix-1-s.webp', w: 1080, h: 1920, alt: "Чому дешеві аналоги — це викинуті гроші?" },
-        { src: 'img/works/11-mechanix-2.webp', small: 'img/works/11-mechanix-2-s.webp', w: 1080, h: 1920, alt: "Легендарні Mechanix в Abrams" },
-        { src: 'img/works/11-mechanix-3.webp', small: 'img/works/11-mechanix-3-s.webp', w: 1080, h: 1920, alt: "Кілька днів навантажень, і від нових рукавиць залишились ганчірки?" },
+        { src: "img/works/11-mechanix-1.webp", small: "img/works/11-mechanix-1-s.webp", w: 1080, h: 1920, alt: "Чому дешеві аналоги — це викинуті гроші?" },
+        { src: "img/works/11-mechanix-2.webp", small: "img/works/11-mechanix-2-s.webp", w: 1080, h: 1920, alt: "Легендарні Mechanix в Abrams" },
+        { src: "img/works/11-mechanix-3.webp", small: "img/works/11-mechanix-3-s.webp", w: 1080, h: 1920, alt: "Кілька днів навантажень, і від нових рукавиць залишились ганчірки?" },
       ],
     },
     {
@@ -153,9 +153,9 @@ window.MIRA = {
       text: "Три сторіс про зимові куртки: чому купують саме тут, від чого мерзнеш і що вдягнути натомість.",
       link: "",
       images: [
-        { src: 'img/works/12-abrams-1.webp', small: 'img/works/12-abrams-1-s.webp', w: 1080, h: 1920, alt: "Чому купують в Abrams, а не в інших магазинах?" },
-        { src: 'img/works/12-abrams-2.webp', small: 'img/works/12-abrams-2-s.webp', w: 1080, h: 1920, alt: "Ти швидко замерзаєш" },
-        { src: 'img/works/12-abrams-3.webp', small: 'img/works/12-abrams-3-s.webp', w: 1080, h: 1920, alt: "Viktos, ексклюзивні куртки" },
+        { src: "img/works/12-abrams-1.webp", small: "img/works/12-abrams-1-s.webp", w: 1080, h: 1920, alt: "Чому купують в Abrams, а не в інших магазинах?" },
+        { src: "img/works/12-abrams-2.webp", small: "img/works/12-abrams-2-s.webp", w: 1080, h: 1920, alt: "Ти швидко замерзаєш" },
+        { src: "img/works/12-abrams-3.webp", small: "img/works/12-abrams-3-s.webp", w: 1080, h: 1920, alt: "Viktos, ексклюзивні куртки" },
       ],
     },
     {
@@ -166,7 +166,102 @@ window.MIRA = {
       text: "Кімната маленьких радощів: книжки, свічки, кіт на дивані й матча з полуницею на столику. А посередині я.",
       link: "",
       images: [
-        { src: 'img/works/13-just-do-it-1.webp', small: 'img/works/13-just-do-it-1-s.webp', w: 2600, h: 1300, alt: "Банер-колаж: Міра на дивані серед постерів, котів, книжок і напоїв" },
+        { src: "img/works/13-just-do-it-1.webp", small: "img/works/13-just-do-it-1-s.webp", w: 2600, h: 1300, alt: "Банер-колаж: Міра на дивані серед постерів, котів, книжок і напоїв" },
+      ],
+    },
+    {
+      id: "not-just-borsht",
+      title: "Not Just Borscht — Айдентика & Логотип",
+      kind: "Концепт логотипу для Instagram акаунту",
+      group: "Логотипи",
+      text: "Концепт логотипу для Instagram-акаунту Not Just Borscht. Спіраль у центрі зчитується як рух, тепло і домашній затишок, а контраст бордового та глибокого синього одразу виділяє знак у стрічці.",
+      link: "https://www.figma.com/design/SLK79HV6y8YqVjXtKZ5jAj/Untitled?node-id=0-1&t=NGRPMvKPQratNd3X-1",
+      images: [
+        { src: "img/works/not-just-borsht-mya4rz14-1.webp", small: "img/works/not-just-borsht-mya4rz14-1-s.webp", w: 1200, h: 1118, alt: "Not Just Borsht" },
+      ],
+    },
+    {
+      id: "starbucks-dyzain-saitu",
+      title: "Starbucks — Редизайн головної сторінки",
+      kind: "Дизайн веб-сайту / UI/UX концепт",
+      group: "Дизайн сайтів",
+      text: "Серія концептів головного екрана у трьох сезонних колірних палітрах. Збалансована композиція, смілива типографіка та апетитний акцент на продукті при збереженні впізнаваної естетики бренду.",
+      link: "https://www.figma.com/design/P00RRt3Q8KmPY1iima4P6U/COFFEE-SITE?node-id=0-1&t=HuP2OMbPIXhfRKA9-1",
+      images: [
+        { src: "img/works/starbucks-dyzain-saitu-mya50m0u-1.webp", small: "img/works/starbucks-dyzain-saitu-mya50m0u-1-s.webp", w: 2000, h: 1293, alt: "Starbucks дизайн сайту, кадр 1" },
+        { src: "img/works/starbucks-dyzain-saitu-mya50m0u-2.webp", small: "img/works/starbucks-dyzain-saitu-mya50m0u-2-s.webp", w: 2000, h: 1293, alt: "Starbucks дизайн сайту, кадр 2" },
+        { src: "img/works/starbucks-dyzain-saitu-mya50m0u-3.webp", small: "img/works/starbucks-dyzain-saitu-mya50m0u-3-s.webp", w: 2000, h: 1293, alt: "Starbucks дизайн сайту, кадр 3" },
+      ],
+    },
+    {
+      id: "miu-miu-kontsept-internet-mahazynu",
+      title: "Miu Miu — Концепт інтернет-магазину",
+      kind: "UI/UX дизайн сайту",
+      group: "Дизайн сайтів",
+      text: "Багатоекранний концепт інтернет-магазину для Miu Miu. Ніжна пастельна палітра, витончена типографіка та повітряний інтерфейс, що передають естетику бренду, поєднуючи преміальний стиль і зручний UX.",
+      link: "https://www.figma.com/design/nYlHJ89XcCdT8Alwe6W2Rf/Bag-design-site?t=HuP2OMbPIXhfRKA9-1",
+      images: [
+        { src: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-1.webp", small: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-1-s.webp", w: 2000, h: 1293, alt: "Miu Miu — Концепт інтернет-магазину, кадр 1" },
+        { src: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-2.webp", small: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-2-s.webp", w: 2000, h: 1293, alt: "Miu Miu — Концепт інтернет-магазину, кадр 2" },
+        { src: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-3.webp", small: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-3-s.webp", w: 2000, h: 1293, alt: "Miu Miu — Концепт інтернет-магазину, кадр 3" },
+        { src: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-4.webp", small: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-4-s.webp", w: 2000, h: 1293, alt: "Miu Miu — Концепт інтернет-магазину, кадр 4" },
+        { src: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-5.webp", small: "img/works/miu-miu-kontsept-internet-mahazynu-mya5acnj-5-s.webp", w: 2000, h: 1293, alt: "Miu Miu — Концепт інтернет-магазину, кадр 5" },
+      ],
+    },
+    {
+      id: "arkhitektura-ta-skulptura-prezentatsiia",
+      title: "Архітектура та скульптура — презентація",
+      kind: "Дизайн презентації",
+      group: "Презентації",
+      text: "Естетичний концепт слайдів на тему архітектури та скульптури з акцентом на контраст, типографіку й музейну подачу. Добре показує роботу з об’ємними візуалами, композицією та читабельністю — роблю такі презентації на замовлення під бізнес, пітчі й навчання.",
+      link: "https://canva.link/ju7iq65dzywevbu",
+      images: [
+        { src: "img/works/arkhitektura-ta-skulptura-prezentatsiia-mya5juto-1.webp", small: "img/works/arkhitektura-ta-skulptura-prezentatsiia-mya5juto-1-s.webp", w: 1920, h: 1080, alt: "Архітектура та скульптура — презентація" },
+      ],
+    },
+    {
+      id: "zrada-prezentatsiia",
+      title: "Зрада — Презентація",
+      kind: "Дизайн презентації",
+      group: "Презентації",
+      text: "Атмосферна презентація на психологічну та філософську тему. Контрастний темно-бордовий фон, антична скульптура як метафора та продумана типографічна ієрархія одразу створюють настрій і тримають фокус на головному питанні.",
+      link: "https://canva.link/gnznif72ve186pe",
+      images: [
+        { src: "img/works/zrada-prezentatsiia-mya5otrw-1.webp", small: "img/works/zrada-prezentatsiia-mya5otrw-1-s.webp", w: 1920, h: 1080, alt: "Зрада — Презентація" },
+      ],
+    },
+    {
+      id: "mira-studio-dyzain-vizytivky",
+      title: "Mira Studio — Дизайн візитівки",
+      kind: "Поліграфія",
+      group: "Візитівка",
+      text: "Стильний макет двосторонньої візитівки у глибоких винних відтінках. Поєднання виразної акцентної типографіки, мінімалістичної сітки та акуратної подачі контактів робить картку такою, яку не хочеться викинути, а хочеться зберегти.",
+      link: "https://canva.link/uukpq38stvoqt6u",
+      images: [
+        { src: "img/works/mira-studio-dyzain-vizytivky-mya5sa18-1.webp", small: "img/works/mira-studio-dyzain-vizytivky-mya5sa18-1-s.webp", w: 1050, h: 600, alt: "Mira Studio — Дизайн візитівки, кадр 1" },
+        { src: "img/works/mira-studio-dyzain-vizytivky-mya5sa18-2.webp", small: "img/works/mira-studio-dyzain-vizytivky-mya5sa18-2-s.webp", w: 1050, h: 600, alt: "Mira Studio — Дизайн візитівки, кадр 2" },
+      ],
+    },
+    {
+      id: "muzyka-prezentatsiia",
+      title: "Музика - презентація",
+      kind: "Дизайн презентації",
+      group: "Презентації",
+      text: "Смілива та динамічна презентація про зв’язок музики, культури й суспільних змін. Глибокий червоний фон, вінілова платівка як центральний акцент і колаж із портретів створюють ефект обкладинки музичного журналу й одразу привертають увагу.",
+      link: "https://canva.link/ei7vjddda4sb5ic",
+      images: [
+        { src: "img/works/muzyka-prezentatsiia-mya5uz1x-1.webp", small: "img/works/muzyka-prezentatsiia-mya5uz1x-1-s.webp", w: 1920, h: 1080, alt: "Музика - презентація" },
+      ],
+    },
+    {
+      id: "not-just-borscht-prezentatsiia-proiektu",
+      title: "Not Just Borscht — Презентація проєкту",
+      kind: "Дизайн презентації",
+      group: "Презентації",
+      text: "Яскрава та сучасна презентація про українську культуру, ідентичність і проєкт Not Just Borscht. Сміливе поєднання синьо-жовтої палітри, колажу зі скульптурою та картою України й акцентної типографіки одразу чіпляє погляд і робить подачу живою та актуальною.",
+      link: "https://canva.link/rq433t06ph4m0in",
+      images: [
+        { src: "img/works/not-just-borscht-prezentatsiia-proiektu-mya5xmvh-1.webp", small: "img/works/not-just-borscht-prezentatsiia-proiektu-mya5xmvh-1-s.webp", w: 1920, h: 1080, alt: "Not Just Borscht — Презентація проєкту" },
       ],
     },
   ],
